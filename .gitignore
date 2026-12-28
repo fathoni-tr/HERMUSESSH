@@ -1,0 +1,20 @@
+# Secrets and files that belong to one machine. Never commit these.
+.dashboard-pw
+.env
+.env.*
+.token
+.tunnel-key*
+.tunnel-url
+.proxy-env
+.ssh-cred
+.tailscale-authkey
+tailscaled.state
+wrangler.toml
+authorized_keys
+host_key
+*-key
+*.pem
+
+# Logs and state
+*.log
+run/
